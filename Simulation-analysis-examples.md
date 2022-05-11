@@ -1,8 +1,5 @@
-# Benchmarking integration of single-cell RNA-seq differential analysis
+## Benchmarking integration of single-cell RNA-seq differential analysis
 -------------------------------------------------------------------------------------------------------------------------
-
-## Simulation analysis examples
-
 [->> Model-free simulation with Pancreas data](https://github.com/noobCoding/Benchmarking-integration-of-scRNAseq-differential-analysis/blob/main/doc/Model-free-simulation-with-Pancreas-data-beta-cells.md)
 <br>
 <img src="https://github.com/noobCoding/Benchmarking-integration-of-scRNAseq-differential-analysis/blob/main/doc/Model-free-simulation-with-Pancreas-data-beta-cells_files/figure-gfm/unnamed-chunk-15-1.png"> 
